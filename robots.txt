@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /blog-audio-post.html
 
 Sitemap: https://www.slatkistoluli.rs/sitemap.xml
